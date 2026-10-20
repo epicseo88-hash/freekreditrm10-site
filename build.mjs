@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, "_source");
 const SITE = "https://freekreditrm10.com";
-const TODAY = "2026-10-01";
+const TODAY = "2026-10-20";
 // Jadiking referral link used by every Register CTA in the shared header/nav.
 const REF_URL = "https://jadiking.my/RF28605599";
 
