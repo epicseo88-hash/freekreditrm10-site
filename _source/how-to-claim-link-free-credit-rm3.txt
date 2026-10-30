@@ -5,8 +5,7 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport"
-      content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 
 
 <!-- =========================================================
@@ -124,22 +123,6 @@
       content="https://freekreditrm10.com/how-to-claim-link-free-credit-rm3/">
 
 
-<meta property="og:image"
-      content="https://freekreditrm10.com/wp-content/uploads/link-free-kredit-rm3-guide.webp">
-
-
-<meta property="og:image:alt"
-      content="Link Free Kredit RM3 claim guide">
-
-
-<meta property="og:image:width"
-      content="1200">
-
-
-<meta property="og:image:height"
-      content="630">
-
-
 <!-- =========================================================
      TWITTER
      ========================================================= -->
@@ -155,10 +138,6 @@
 
 <meta name="twitter:description"
       content="Learn how to claim free credit RM3, check Joylink RM3 offer eligibility, review turnover and withdrawal terms, and avoid outdated links.">
-
-
-<meta name="twitter:image"
-      content="https://freekreditrm10.com/wp-content/uploads/link-free-kredit-rm3-guide.webp">
 
 
 <!-- =========================================================
@@ -189,8 +168,8 @@
       "logo": {
         "@type": "ImageObject",
         "@id": "https://freekreditrm10.com/#logo",
-        "url": "https://freekreditrm10.com/wp-content/uploads/freekreditrm10-logo.png",
-        "contentUrl": "https://freekreditrm10.com/wp-content/uploads/freekreditrm10-logo.png",
+        "url": "https://freekreditrm10.com/brand/logo.png",
+        "contentUrl": "https://freekreditrm10.com/brand/logo.png",
         "caption": "FreeKreditRM10"
       }
     },
@@ -310,7 +289,7 @@
 
       "image": {
         "@type": "ImageObject",
-        "url": "https://freekreditrm10.com/wp-content/uploads/link-free-kredit-rm3-guide.webp",
+        "url": "https://freekreditrm10.com/brand/cover.svg",
         "width": 1200,
         "height": 630
       },
@@ -383,11 +362,11 @@
 }
 </script>
 
+
 </head>
 
 
 <body>
-
 <main id="main-content">
 
 <article itemscope
@@ -445,7 +424,7 @@
 <p>
     If you want to understand promotional credit more broadly, start with
     our main
-    <a href="https://freekreditrm10.com/"
+    <a href="/"
        title="Free Kredit RM10 Malaysia Guide">
         <strong>Free Kredit RM10 Malaysia</strong>
     </a>
@@ -812,7 +791,7 @@ Some RM3 offers are linked to new-account registration.
 
 <p>
 For a broader explanation of this process, see our
-<a href="https://freekreditrm10.com/how-to-register-dapat-free-credit-e-wallet/"
+<a href="/how-to-register-dapat-free-credit-e-wallet/"
    title="Register Dapat Free Credit E-Wallet">
 <strong>register dapat free credit e-wallet</strong>
 </a>
@@ -928,7 +907,7 @@ the actual bonus terms.
 
 <p>
 For the broader entity topic, read our
-<a href="https://freekreditrm10.com/joylink-free-credit/"
+<a href="/joylink-free-credit/"
    title="Joylink Free Credit Guide">
 <strong>Joylink free credit</strong>
 </a>
@@ -1051,7 +1030,7 @@ A larger headline value should never be assumed to have better terms.
 
 <p>
 For the broader RM10 topic, see
-<a href="https://freekreditrm10.com/"
+<a href="/"
    title="Free Kredit RM10 Malaysia">
 <strong>free kredit RM10</strong>
 </a>.
@@ -1060,7 +1039,7 @@ For the broader RM10 topic, see
 
 <p>
 For higher-value Joylink search intent, see
-<a href="https://freekreditrm10.com/maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit/"
+<a href="/maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit/"
    title="Joy Link Free Credit RM100 No Deposit">
 <strong>Joy Link free credit RM100 no deposit</strong>
 </a>.
@@ -1167,7 +1146,7 @@ It does not automatically prove that no deposit is required.
 
 <p>
 Some RM3 promotions may genuinely be
-<a href="https://freekreditrm10.com/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
+<a href="/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
    title="Free Kredit No Deposit Malaysia">
 <strong>free kredit no deposit</strong>
 </a>,
@@ -1784,7 +1763,7 @@ Does link free credit RM3 require a deposit?
 
 <p>
 It depends on the campaign. An offer should specifically state
-<a href="https://freekreditrm10.com/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
+<a href="/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
    title="Free Kredit No Deposit">
 <strong>free kredit no deposit</strong>
 </a>
@@ -1897,7 +1876,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/joylink-free-credit/"
+<a href="/joylink-free-credit/"
    title="Joylink Free Credit">
 
 <strong>Joylink free credit</strong>
@@ -1911,7 +1890,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/joy-link-free-credit-rm10/"
+<a href="/joy-link-free-credit-rm10/"
    title="Joy Link Free Credit RM10">
 
 <strong>Joy Link Free Credit RM10</strong>
@@ -1925,7 +1904,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/"
+<a href="/"
    title="Free Kredit RM10 Malaysia">
 
 <strong>Free Kredit RM10 Malaysia</strong>
@@ -1939,7 +1918,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
+<a href="/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
    title="Free Kredit No Deposit">
 
 <strong>free kredit no deposit</strong>
@@ -1953,7 +1932,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit/"
+<a href="/maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit/"
    title="Joy Link Free Credit RM100 No Deposit">
 
 <strong>Joy Link free credit RM100 no deposit</strong>
@@ -1967,7 +1946,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/how-to-register-dapat-free-credit-e-wallet/"
+<a href="/how-to-register-dapat-free-credit-e-wallet/"
    title="Register Dapat Free Credit E-Wallet">
 
 <strong>register dapat free credit e-wallet</strong>
@@ -1981,7 +1960,7 @@ Continue with the guide that matches your search intent.
 
 <li>
 
-<a href="https://freekreditrm10.com/top-10-slot-games-to-play-using-free-kredit-rm10/"
+<a href="/top-10-slot-games-to-play-using-free-kredit-rm10/"
    title="Slot Games Free Kredit RM10">
 
 <strong>slot games free kredit RM10</strong>
@@ -2087,6 +2066,7 @@ Whether you search for
      ========================================================= -->
 
 
+
 <footer class="article-footer">
 
 <hr>
@@ -2149,6 +2129,45 @@ current terms before claiming.
 
 </main>
 
+<!-- JADIKING CRO START: standalone, removable component -->
+<style id="jdk-rm3-cro-style">
+#jdk-rm3-cro{position:fixed;right:18px;bottom:83px;width:min(340px,calc(100vw - 28px));z-index:9998;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#fff;filter:drop-shadow(0 14px 26px rgba(0,0,0,.55))}
+#jdk-rm3-cro *{box-sizing:border-box}#jdk-rm3-cro .jdk-panel{position:relative;overflow:hidden;border:1px solid #f2c65b;border-radius:18px;background:radial-gradient(circle at 95% 0%,#aa2329 0%,#5b0e16 48%,#22090d 100%);padding:17px 17px 15px}
+#jdk-rm3-cro .jdk-panel:before{content:'✦';position:absolute;right:22px;top:23px;color:#ffdc76;font-size:48px;opacity:.17;pointer-events:none}
+#jdk-rm3-cro .jdk-kicker{display:inline-block;background:#f5d46b;color:#431018;font-weight:900;font-size:10px;letter-spacing:.13em;border-radius:20px;padding:5px 10px}
+#jdk-rm3-cro .jdk-title{font-size:24px;font-weight:900;line-height:1.16;margin:12px 25px 10px 0;color:#fff}
+#jdk-rm3-cro .jdk-feature{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-top:1px solid rgba(255,220,150,.2)}
+#jdk-rm3-cro .jdk-symbol{font-size:23px;line-height:1.1}#jdk-rm3-cro .jdk-feature strong{display:block;font-size:14px;color:#ffe49a}#jdk-rm3-cro .jdk-feature span{display:block;font-size:12px;color:#f8e3df;line-height:1.4}
+#jdk-rm3-cro .jdk-cta{display:block;text-align:center;margin-top:12px;padding:12px 10px;border-radius:11px;background:linear-gradient(110deg,#ffebaa,#efb933);color:#39130a!important;font-weight:900;font-size:14px;text-decoration:none;box-shadow:0 4px 0 #986b1e}
+#jdk-rm3-cro .jdk-cta:hover{filter:brightness(1.07);text-decoration:none}#jdk-rm3-cro .jdk-fine{font-size:10px;color:#ead0c9;text-align:center;margin:11px 0 0;line-height:1.4}
+#jdk-rm3-cro .jdk-close{position:absolute;top:10px;right:10px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.2);color:white;border-radius:50%;height:29px;width:29px;cursor:pointer;font-size:18px;line-height:1}
+#jdk-rm3-cro .jdk-tab{display:none;margin-left:auto;background:linear-gradient(110deg,#6f1019,#b42b2b);color:#ffe6a1;border:1px solid #f2c65b;border-radius:100px;padding:10px 15px;font-weight:800;cursor:pointer;font-size:12px;box-shadow:0 8px 24px #0008}
+#jdk-rm3-cro.jdk-collapsed{width:auto}#jdk-rm3-cro.jdk-collapsed .jdk-panel{display:none}#jdk-rm3-cro.jdk-collapsed .jdk-tab{display:block}
+@media(max-width:600px){#jdk-rm3-cro{right:10px;bottom:76px;width:min(315px,calc(100vw - 20px))}#jdk-rm3-cro .jdk-panel{padding:13px 14px}#jdk-rm3-cro .jdk-title{font-size:20px;margin:9px 26px 7px 0}#jdk-rm3-cro .jdk-feature{padding:6px 0}#jdk-rm3-cro .jdk-cta{margin-top:8px;padding:10px}#jdk-rm3-cro .jdk-fine{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){#jdk-rm3-cro *{animation:none!important;transition:none!important}}
+</style>
+<aside id="jdk-rm3-cro" aria-label="Sponsored Jadiking promotions">
+ <div class="jdk-panel">
+  <button type="button" class="jdk-close" aria-label="Minimize Jadiking promotion" title="Minimize">&times;</button>
+  <span class="jdk-kicker">JADIKING · FEATURED OFFER</span>
+  <div class="jdk-title">🎁 Your Daily Rewards Await</div>
+  <div class="jdk-feature"><span class="jdk-symbol" aria-hidden="true">🧧</span><div><strong>Angpao Rain · Daily at 8 PM</strong><span>Check in at 8:00 PM Malaysia time for the daily event.</span></div></div>
+  <div class="jdk-feature"><span class="jdk-symbol" aria-hidden="true">🎁</span><div><strong>365 Days Free Credit Offer</strong><span>Explore the offer and check current eligibility and claim terms.</span></div></div>
+  <a class="jdk-cta" href="https://jadiking.my/RF28605599" target="_blank" rel="noopener noreferrer sponsored" data-jdk-cro="register">Explore JADIKING Offers →</a>
+  <p class="jdk-fine">Separate JADIKING promotion, not a Joylink RM3 offer. 18+ · Terms and eligibility apply.</p>
+ </div>
+ <button type="button" class="jdk-tab" aria-label="Show Jadiking promotions">🧧 JADIKING Rewards</button>
+</aside>
+<script id="jdk-rm3-cro-script">
+(function(){
+ var root=document.getElementById('jdk-rm3-cro');if(!root)return;
+ function track(action){try{if(typeof window.gtag==='function')window.gtag('event','jadiking_cro_'+action,{page_location:location.href,cro_placement:'rm3_article_floating'});}catch(e){}}
+ root.querySelector('.jdk-close').addEventListener('click',function(){root.classList.add('jdk-collapsed');track('minimize');});
+ root.querySelector('.jdk-tab').addEventListener('click',function(){root.classList.remove('jdk-collapsed');track('expand');});
+ root.querySelector('.jdk-cta').addEventListener('click',function(){track('click');});
+})();
+</script>
+<!-- JADIKING CRO END -->
 </body>
 
 </html>

@@ -408,6 +408,33 @@
 </style>
 
 
+<style id="fkr-gasing-angpao-cro-style">
+#fkr-gasing-cro[hidden]{display:none!important}
+#fkr-gasing-cro{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;padding:18px;background:rgba(8,4,2,.83);backdrop-filter:blur(6px);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#fkr-gasing-cro *{box-sizing:border-box}
+#fkr-gasing-cro .gc-panel{position:relative;width:min(100%,420px);max-height:min(92dvh,760px);overflow:auto;padding:25px 21px 20px;border:1px solid #eac260;border-radius:24px;background:radial-gradient(circle at 50% -10%,#9e291e 0,#611610 43%,#240a09 100%);box-shadow:0 0 0 5px rgba(237,187,67,.09),0 24px 90px #000b;text-align:center;color:#fff3d4}
+#fkr-gasing-cro .gc-panel:before{content:"";position:absolute;inset:8px;pointer-events:none;border:1px solid rgba(255,218,120,.26);border-radius:17px}
+#fkr-gasing-cro .gc-close{position:absolute;top:10px;right:12px;z-index:2;border:0;background:rgba(0,0,0,.24);border-radius:50%;width:34px;height:34px;color:#fff4df;font-size:25px;line-height:1;cursor:pointer}
+#fkr-gasing-cro .gc-brand{margin:2px 0 7px;font-size:12px;font-weight:800;letter-spacing:.19em;color:#ffdd83;text-transform:uppercase}
+#fkr-gasing-cro .gc-head{margin:0!important;padding:0!important;border:0!important;font-family:Georgia,serif;font-size:clamp(24px,6vw,31px)!important;line-height:1.17;color:#ffe7a1!important;text-shadow:0 2px 8px #350707}
+#fkr-gasing-cro .gc-time{display:inline-block;margin:12px auto 3px;padding:7px 14px;border:1px solid #f7c961;border-radius:99px;background:#3e130b;color:#fff3c9;font-size:14px;font-weight:800;letter-spacing:.025em}
+#fkr-gasing-cro .gc-envelope{display:block;position:relative;margin:18px auto 14px;width:148px;height:122px;border:0;background:none;cursor:pointer;filter:drop-shadow(0 12px 15px #16030188);animation:gc-wiggle 2.8s ease-in-out infinite}
+#fkr-gasing-cro .gc-envelope .gc-body{position:absolute;inset:18px 7px 4px;border:3px solid #ffcc68;border-radius:13px;background:linear-gradient(145deg,#e83d2d,#a90f14);box-shadow:inset 0 0 0 3px #ae1819}
+#fkr-gasing-cro .gc-envelope .gc-flap{position:absolute;top:18px;left:7px;width:134px;height:66px;background:linear-gradient(155deg,#ff6242,#c21920);clip-path:polygon(0 0,100% 0,50% 100%);border-top:3px solid #ffcb69}
+#fkr-gasing-cro .gc-envelope .gc-seal{position:absolute;top:51px;left:51px;display:grid;place-items:center;width:47px;height:47px;border:3px solid #ffe5a1;border-radius:50%;background:#d7a337;color:#7e1012;font-size:26px;font-weight:900;box-shadow:0 0 0 3px #a51917}
+#fkr-gasing-cro .gc-envelope.gc-open{animation:none;transform:scale(1.06)}
+#fkr-gasing-cro .gc-envelope.gc-open .gc-flap{transform:translateY(-15px) scaleY(-.75);transform-origin:top;transition:transform .35s}
+#fkr-gasing-cro .gc-copy{margin:6px 0 13px;color:#fff0d4;font-size:15px;line-height:1.6}
+#fkr-gasing-cro .gc-hint{font-size:12px;color:#ffdd9e;margin:0 0 10px}
+#fkr-gasing-cro .gc-cta{display:block;width:100%;padding:14px 10px;border-radius:11px;border:1px solid #ffe6a4;background:linear-gradient(180deg,#ffe6a3,#eab840);color:#4d170c!important;text-decoration:none!important;font-weight:900;font-size:15px;letter-spacing:.025em;box-shadow:0 5px 0 #a26d1c}
+#fkr-gasing-cro .gc-cta:hover,#fkr-gasing-cro .gc-cta:focus{filter:brightness(1.08)}
+#fkr-gasing-cro .gc-skip{margin:14px auto 0;display:block;border:0;background:transparent;color:#ffe0aa;text-decoration:underline;cursor:pointer;font-size:13px}
+#fkr-gasing-cro .gc-disclaimer{margin:13px 0 0;color:#ebc6ac;font-size:10.5px;line-height:1.5}
+@keyframes gc-wiggle{0%,75%,100%{transform:rotate(0)}80%{transform:rotate(-5deg)}85%{transform:rotate(5deg)}90%{transform:rotate(-3deg)}95%{transform:rotate(2deg)}}
+@media(prefers-reduced-motion:reduce){#fkr-gasing-cro .gc-envelope{animation:none}}
+@media(max-height:590px){#fkr-gasing-cro .gc-panel{padding-top:14px}#fkr-gasing-cro .gc-envelope{margin:8px auto;height:105px}}
+</style>
+
 <style id="fkr-shared">
 :root{--fkr-bg:#0C0704;--fkr-bg2:#160D07;--fkr-surface:#1D130A;--fkr-gold:#E7B92E;--fkr-gold2:#F5D46B;--fkr-gold-deep:#9C7A1E;--fkr-ink:#160D07;--fkr-text:#F6EFE1;--fkr-muted:#B7A688;--fkr-line:rgba(231,185,46,.22);--fkr-line-soft:rgba(246,239,225,.08)}
 *{box-sizing:border-box}
@@ -525,7 +552,6 @@ body{padding-top:46px!important;padding-bottom:64px!important}
 <a class="fkrhdr-logo" href="/" aria-label="FreeKreditRM10 home"><img src="/brand/logo.png" alt="FreeKreditRM10" width="640" height="140"></a>
 <a class="fkrhdr-grp" href="https://jadiking.my/RF28605599" target="_blank" rel="noopener">REGISTER<br>HERE</a>
 </header>
-
 <main id="main-content">
 
 <article itemscope
@@ -2712,9 +2738,10 @@ body{padding-top:46px!important;padding-bottom:64px!important}
 
 
 
+
 <aside class="fkr-related" aria-label="Related guides">
 <h2>Related guides</h2>
-<ul><li><a href="/how-to-register-dapat-free-credit-e-wallet/">Register Dapat Free Credit E-Wallet</a></li><li><a href="/top-7-slot-malaysia-platform-to-claim-free-credit-no-deposit-rm10/">Slot Free Credit RM10 Malaysia</a></li><li><a href="/top-10-slot-games-to-play-using-free-kredit-rm10/">10 Slot Games Free Kredit RM10</a></li><li><a href="/rm10-free-credit-casino-jadiking8-online-gaming/">RM10 Free Credit Casino</a></li><li><a href="/joylink-free-credit/">Joylink Free Credit Malaysia</a></li><li><a href="/joy-link-free-credit-rm10/">Link Free Kredit RM10</a></li></ul>
+<ul><li><a href="/free-kredit-rm10-malaysia-guide/">Free Kredit RM10 Malaysia</a></li><li><a href="/new-year-promo-still-ongoing-get-our-free-credit-10-no-deposit-when-you-sign-up/">Free Credit 10 No Deposit</a></li><li><a href="/rm10-free-credit-casino-jadiking8-online-gaming/">RM10 Free Credit Casino</a></li><li><a href="/jadiking88-exclusive-unleash-january-thrills-with-rm10-free-credit-and-exciting-promotions/">Jadiking88 Free Credit RM10</a></li><li><a href="/how-to-register-dapat-free-credit-e-wallet/">Register Dapat Free Credit E-Wallet</a></li><li><a href="/how-to-register-dapat-free-credit-e-wallet-with-jadiking/">Register Dapat Free Credit</a></li></ul>
 </aside>
 <footer class="article-footer">
 
@@ -2782,6 +2809,41 @@ body{padding-top:46px!important;padding-bottom:64px!important}
 
 </main>
 
+<!-- GASING Play CRO overlay: additive only; existing article and links preserved. -->
+<div id="fkr-gasing-cro" hidden>
+ <div class="gc-panel" role="dialog" aria-modal="true" aria-labelledby="gc-heading" aria-describedby="gc-description" tabindex="-1">
+  <button type="button" class="gc-close" aria-label="Close promotion">&times;</button>
+  <p class="gc-brand">GASING PLAY · DAILY EVENT</p>
+  <h2 class="gc-head" id="gc-heading">ANGPAO RAIN<br>EVERY NIGHT!</h2>
+  <div class="gc-time">10:00 PM · Malaysia Time (MYT)</div>
+  <button type="button" class="gc-envelope" aria-label="Open Angpao envelope">
+   <span class="gc-body"></span><span class="gc-flap"></span><span class="gc-seal" aria-hidden="true">福</span>
+  </button>
+  <p class="gc-hint" id="gc-hint">Tap the red packet to discover the event</p>
+  <p class="gc-copy" id="gc-description">Discover GASING Play's <strong>daily Angpao Rain at 10 PM</strong>. Explore the event and check the latest participation rules on GASING Play.</p>
+  <a class="gc-cta" href="https://gasingplay.com/register?ref=REF0000016392" target="_blank" rel="noopener noreferrer sponsored" data-cro-brand="gasingplay" data-cro-placement="angpao_popup">EXPLORE GASING PLAY →</a>
+  <button type="button" class="gc-skip">Continue reading this guide</button>
+  <p class="gc-disclaimer">18+ only. Promotional event and eligibility are subject to current terms. Rewards are not guaranteed. This is a GASING Play referral link; the event is separate from the RM10 no-deposit information in this article. Play responsibly.</p>
+ </div>
+</div>
+<script id="fkr-gasing-angpao-cro-js">
+(function(){
+  'use strict';
+  var root=document.getElementById('fkr-gasing-cro');if(!root)return;
+  var panel=root.querySelector('.gc-panel'),close=root.querySelector('.gc-close'),skip=root.querySelector('.gc-skip'),env=root.querySelector('.gc-envelope'),hint=root.querySelector('#gc-hint'),cta=root.querySelector('.gc-cta');
+  var key='fkr_rm10_comparison_gasing_angpao_seen_v1',lastFocus=null,shown=false;
+  function track(name){try{if(typeof window.gtag==='function')window.gtag('event',name,{cro_brand:'gasingplay',cro_page:'rm10_no_deposit_comparison',cro_placement:'angpao_popup'});}catch(e){}}
+  function hide(){root.hidden=true;document.body.style.overflow='';if(lastFocus&&typeof lastFocus.focus==='function')lastFocus.focus();track('angpao_cro_close');}
+  function show(){if(shown)return;shown=true;lastFocus=document.activeElement;root.hidden=false;document.body.style.overflow='hidden';close.focus();track('angpao_cro_view');}
+  close.addEventListener('click',hide);skip.addEventListener('click',hide);
+  root.addEventListener('click',function(e){if(e.target===root)hide();});
+  env.addEventListener('click',function(){env.classList.add('gc-open');hint.textContent='GASING Play Angpao Rain · Daily at 10 PM MYT';track('angpao_cro_open');cta.focus();});
+  cta.addEventListener('click',function(){track('angpao_cro_register_click');});
+  document.addEventListener('keydown',function(e){if(root.hidden)return;if(e.key==='Escape'){hide();return;}if(e.key==='Tab'){var f=[close,env,cta,skip];var i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus();}}});
+  try{if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,'1');}catch(e){}
+  window.setTimeout(show,1400);
+})();
+</script>
 <nav class="fkrnav" aria-label="Site"><a href="/"><svg viewBox="0 0 24 24" fill="none"><path d="M4 11l8-6 8 6v9a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Home</a><a href="/free-kredit-rm10-malaysia-guide/"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8h7M9 12h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Guide</a><a href="https://jadiking.my/promotion" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M4 9h16v10a1 1 0 01-1 1H5a1 1 0 01-1-1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 6.5A1.5 1.5 0 014.5 5h15A1.5 1.5 0 0121 6.5V9H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 5v15" stroke="currentColor" stroke-width="1.6"/></svg>Offers</a><a href="/blog/" aria-current="page"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Blog</a><a href="https://jadiking.my/RF28605599" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none"><path d="M3 8l3 3 6-7 6 7 3-3-2 11H5L3 8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Register</a></nav>
 </body>
 

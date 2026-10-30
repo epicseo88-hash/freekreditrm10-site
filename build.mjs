@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const SRC = join(ROOT, "_source");
 const SITE = "https://freekreditrm10.com";
-const TODAY = "2026-10-20";
+const TODAY = "2026-10-30";
 // Jadiking referral link used by every Register CTA in the shared header/nav.
 const REF_URL = "https://jadiking.my/RF28605599";
 
@@ -57,6 +57,11 @@ const PATHMAP = {
   "tag-register-dapat-free-credit.txt": "tag/register-dapat-free-credit",
   "elevate-your-gaming-with-rm5-free-credit-at-trusted-online-slot-malaysia.txt": "elevate-your-gaming-with-rm5-free-credit-at-trusted-online-slot-malaysia",
   "about-us-jadiking-2-0.txt": "about-us-jadiking-2-0",
+  "jadiking-malaysia.txt": "jadiking-malaysia",
+  "joylink-free-credit-2026.txt": "joylink-free-credit-2026",
+  "online-casino-free-credit-malaysia.txt": "online-casino-free-credit-malaysia",
+  "free-kredit-rm88-malaysia.txt": "free-kredit-rm88-malaysia",
+  "free-credit-register-claim-slot-malaysia.txt": "free-credit-register-claim-slot-malaysia",
   "jili-slot-providers-january-charm-get-our-jili-free-kredit-when-you-sign-up.txt": "jili-slot-providers-january-charm-get-our-jili-free-kredit-when-you-sign-up",
   "claim-our-january-promo-of-free-kredit-88-and-no-deposit-rm10-bonus.txt": "claim-our-january-promo-of-free-kredit-88-and-no-deposit-rm10-bonus",
   "joker-free-rm10-how-to-get-the-most-out-of-your-bonus.txt": "joker-free-rm10-how-to-get-the-most-out-of-your-bonus",
@@ -132,6 +137,9 @@ const GROUPS = [
       "tag/register-dapat-free-credit",
       "how-to-claim-link-free-credit-rm3",
       "about-us-jadiking-2-0",
+      "jadiking-malaysia",
+      "online-casino-free-credit-malaysia",
+      "free-credit-register-claim-slot-malaysia",
       "100cuci-in-depth-review-benefits-and-a-similar-alternative",
     ],
   },
@@ -148,6 +156,7 @@ const GROUPS = [
       "why-link-free-credit-rm5-matters-understanding-the-benefits-for-players",
       "joylink-free-credit",
       "joy-link-free-credit-rm10",
+      "joylink-free-credit-2026",
       "maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit",
       "get-your-jili-free-kredit-bonus-today",
       "jili-jamboree-unlocking-rm3-free-credit-and-more-in-our-e-wallet-casino",
@@ -205,6 +214,7 @@ const GROUPS = [
       "free-kredit-rm5",
       "free-kredit-rm5-vs-rm10",
       "free-kredit-rm88",
+      "free-kredit-rm88-malaysia",
       "free-kredit-rm100",
       "compare-free-kredit-malaysia",
     ],

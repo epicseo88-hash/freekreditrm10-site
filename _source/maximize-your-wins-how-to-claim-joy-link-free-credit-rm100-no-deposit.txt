@@ -4,7 +4,7 @@
 <head>
 
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 
 <!-- =========================================================
 SEO TARGETING
@@ -108,15 +108,6 @@ content="Understand Joylink RM100 promotions, including claim steps, eligibility
 <meta property="og:url"
 content="https://freekreditrm10.com/maximize-your-wins-how-to-claim-joy-link-free-credit-rm100-no-deposit/">
 
-<meta property="og:image"
-content="https://freekreditrm10.com/wp-content/uploads/joy-link-free-credit-rm100-guide.webp">
-
-<meta property="og:image:alt"
-content="Joy Link Free Credit RM100 Claim Eligibility Turnover and Withdrawal Guide">
-
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
 
 <!-- =========================================================
 TWITTER / X
@@ -129,9 +120,6 @@ content="Joy Link Free Credit RM100: Claim & Terms Guide">
 
 <meta name="twitter:description"
 content="Joylink RM100 explained: eligibility, no-deposit claims, slots, turnover and withdrawal conditions.">
-
-<meta name="twitter:image"
-content="https://freekreditrm10.com/wp-content/uploads/joy-link-free-credit-rm100-guide.webp">
 
 
 <!-- =========================================================
@@ -169,8 +157,8 @@ This page is an editorial guide, not one permanent RM100 offer.
       "logo": {
         "@type": "ImageObject",
         "@id": "https://freekreditrm10.com/#logo",
-        "url": "https://freekreditrm10.com/wp-content/uploads/freekreditrm10-logo.png",
-        "contentUrl": "https://freekreditrm10.com/wp-content/uploads/freekreditrm10-logo.png",
+        "url": "https://freekreditrm10.com/brand/logo.png",
+        "contentUrl": "https://freekreditrm10.com/brand/logo.png",
         "caption": "FreeKreditRM10"
       }
     },
@@ -257,7 +245,7 @@ This page is an editorial guide, not one permanent RM100 offer.
       },
       "image": {
         "@type": "ImageObject",
-        "url": "https://freekreditrm10.com/wp-content/uploads/joy-link-free-credit-rm100-guide.webp",
+        "url": "https://freekreditrm10.com/brand/cover.svg",
         "width": 1200,
         "height": 630
       },
@@ -318,11 +306,11 @@ This page is an editorial guide, not one permanent RM100 offer.
 }
 </script>
 
+
 </head>
 
 
 <body>
-
 <main id="main-content">
 
 <article itemscope itemtype="https://schema.org/Article">
@@ -559,7 +547,7 @@ The final offer must still be checked.
 
 <p>
 For broader Joylink search intent, read our
-<a href="https://freekreditrm10.com/joylink-free-credit/"
+<a href="/joylink-free-credit/"
 title="Joylink Free Credit">
 <strong>Joylink free credit</strong>
 </a>
@@ -1183,7 +1171,7 @@ check whether its detailed terms contain:
 
 <p>
 For game-selection information, see our
-<a href="https://freekreditrm10.com/top-10-slot-games-to-play-using-free-kredit-rm10/"
+<a href="/top-10-slot-games-to-play-using-free-kredit-rm10/"
 title="Slot Games Free Kredit RM10">
 <strong>slot games free kredit RM10</strong>
 </a>
@@ -1561,7 +1549,7 @@ rather than comparing only:
 
 <p>
 For the smaller Joylink amount, read our
-<a href="https://freekreditrm10.com/joy-link-free-credit-rm10/"
+<a href="/joy-link-free-credit-rm10/"
 title="Link Free Kredit RM10">
 <strong>link free kredit RM10</strong>
 </a>
@@ -2365,7 +2353,7 @@ Related Joylink, RM100 & Free Credit Guides
 
 <li>
 
-<a href="https://freekreditrm10.com/joylink-free-credit/"
+<a href="/joylink-free-credit/"
 title="Joylink Free Credit">
 
 <strong>Joylink free credit</strong>
@@ -2380,7 +2368,7 @@ different promotional amounts and how to verify destination offers.
 
 <li>
 
-<a href="https://freekreditrm10.com/joy-link-free-credit-rm10/"
+<a href="/joy-link-free-credit-rm10/"
 title="Link Free Kredit RM10">
 
 <strong>link free kredit RM10</strong>
@@ -2394,7 +2382,7 @@ title="Link Free Kredit RM10">
 
 <li>
 
-<a href="https://freekreditrm10.com/how-to-claim-link-free-credit-rm3/"
+<a href="/how-to-claim-link-free-credit-rm3/"
 title="Link Free Kredit RM3">
 
 <strong>link free kredit RM3</strong>
@@ -2408,7 +2396,7 @@ title="Link Free Kredit RM3">
 
 <li>
 
-<a href="https://freekreditrm10.com/why-link-free-credit-rm5-matters-understanding-the-benefits-for-players/"
+<a href="/why-link-free-credit-rm5-matters-understanding-the-benefits-for-players/"
 title="Link Free Credit RM5">
 
 <strong>link free credit RM5</strong>
@@ -2422,7 +2410,7 @@ title="Link Free Credit RM5">
 
 <li>
 
-<a href="https://freekreditrm10.com/top-7-slot-malaysia-platform-to-claim-free-credit-no-deposit-rm10/"
+<a href="/top-7-slot-malaysia-platform-to-claim-free-credit-no-deposit-rm10/"
 title="Slot Free Credit RM10">
 
 <strong>slot free credit RM10</strong>
@@ -2436,7 +2424,7 @@ title="Slot Free Credit RM10">
 
 <li>
 
-<a href="https://freekreditrm10.com/top-10-slot-games-to-play-using-free-kredit-rm10/"
+<a href="/top-10-slot-games-to-play-using-free-kredit-rm10/"
 title="Slot Games Free Kredit RM10">
 
 <strong>slot games free kredit RM10</strong>
@@ -2451,7 +2439,7 @@ bonus compatibility.
 
 <li>
 
-<a href="https://freekreditrm10.com/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
+<a href="/best-online-casinos-offering-free-credit-10-no-deposit-in-malaysia/"
 title="Free Kredit No Deposit">
 
 <strong>free kredit no deposit</strong>
@@ -2465,7 +2453,7 @@ title="Free Kredit No Deposit">
 
 <li>
 
-<a href="https://freekreditrm10.com/"
+<a href="/"
 title="Free Kredit RM10 Malaysia">
 
 <strong>Free Kredit RM10 Malaysia</strong>
@@ -2556,6 +2544,7 @@ means.
 <!-- =========================================================
 EDITORIAL FOOTER
 ========================================================= -->
+
 
 <footer class="article-footer">
 
@@ -2649,6 +2638,54 @@ not dependable income.
 
 </main>
 
+<!-- GASING PLAY CRO ADD-ON START: original article and existing elements remain unchanged -->
+<style id="gasing-angpao-cro-style">
+#gasing-angpao-cro{position:fixed;right:16px;bottom:78px;z-index:10020;width:min(340px,calc(100vw - 32px));font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;filter:drop-shadow(0 10px 24px rgba(0,0,0,.48))}
+#gasing-angpao-cro[hidden]{display:none!important}
+#gasing-angpao-cro .ga-panel{position:relative;border:1px solid #eac15b;border-radius:18px;background:linear-gradient(145deg,#6b0918,#a30e21 55%,#590713);padding:19px 18px 16px;text-align:center;box-shadow:inset 0 0 0 2px rgba(255,216,102,.13)}
+#gasing-angpao-cro .ga-close{position:absolute;right:9px;top:8px;border:0;background:rgba(0,0,0,.25);color:white;width:30px;height:30px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
+#gasing-angpao-cro .ga-brand{color:#ffdf81;font-weight:800;letter-spacing:.11em;font-size:11px}
+#gasing-angpao-cro .ga-envelope{display:block;margin:8px auto 7px;font-size:46px;line-height:1.1;animation:ga-float 2.6s ease-in-out infinite}
+#gasing-angpao-cro .ga-title{margin:4px 0 9px;font-size:22px;font-weight:900;line-height:1.2;color:#fff4cc}
+#gasing-angpao-cro .ga-offers{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+#gasing-angpao-cro .ga-offer{padding:10px 7px;border:1px solid rgba(255,218,114,.55);border-radius:10px;background:rgba(0,0,0,.22);font-size:12px;line-height:1.4}
+#gasing-angpao-cro .ga-offer b{display:block;font-size:17px;color:#ffe080}
+#gasing-angpao-cro .ga-button{display:block;padding:12px 16px;border-radius:11px;background:linear-gradient(180deg,#ffe999,#e8ad2f);color:#381009!important;text-decoration:none!important;font-weight:900;font-size:15px;box-shadow:0 3px 0 #a97412}
+#gasing-angpao-cro .ga-note{margin:10px 0 0;font-size:10px;line-height:1.45;color:#ffe3d7}
+#gasing-angpao-cro .ga-dismiss{border:0;background:transparent;color:#ffdfb4;text-decoration:underline;font-size:11px;margin-top:9px;cursor:pointer}
+@keyframes ga-float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-5px) rotate(5deg)}}
+@media(max-width:480px){#gasing-angpao-cro{right:10px;bottom:70px;width:min(310px,calc(100vw - 20px))}#gasing-angpao-cro .ga-panel{padding:13px 13px 12px}#gasing-angpao-cro .ga-envelope{font-size:35px;margin:2px auto}#gasing-angpao-cro .ga-title{font-size:19px}}
+@media(prefers-reduced-motion:reduce){#gasing-angpao-cro .ga-envelope{animation:none}}
+</style>
+<aside id="gasing-angpao-cro" aria-label="GASING Play promotion" hidden>
+ <div class="ga-panel">
+  <button type="button" class="ga-close" aria-label="Close GASING Play offer">&times;</button>
+  <div class="ga-brand">GASING PLAY</div>
+  <span class="ga-envelope" aria-hidden="true">🧧</span>
+  <div class="ga-title">A Little Extra, Every Night!</div>
+  <div class="ga-offers">
+   <div class="ga-offer"><b>RM10 Free</b>Upon registration*</div>
+   <div class="ga-offer"><b>10 PM MYT</b>Daily Angpao Rain*</div>
+  </div>
+  <a class="ga-button" href="https://gasingplay.com/register?ref=REF0000016392" target="_blank" rel="sponsored noopener noreferrer" aria-label="Visit GASING Play registration (affiliate link)">Explore GASING Play →</a>
+  <p class="ga-note">GASING Play is a separate platform, not Joylink. *Eligibility and promotion terms apply. RM10 promotional credit is not necessarily withdrawable cash. Adults only. Affiliate link.</p>
+  <button type="button" class="ga-dismiss">Continue reading</button>
+ </div>
+</aside>
+<script id="gasing-angpao-cro-script">
+(function(){
+ var panel=document.getElementById('gasing-angpao-cro');if(!panel)return;
+ var key='fkr_gasing_joylink_rm100_cro_dismissed';
+ function event(name){if(typeof window.gtag==='function')window.gtag('event',name,{event_category:'gasing_angpao_cro',source_page:'joylink_rm100',destination:'gasingplay'});}
+ function close(){panel.hidden=true;try{sessionStorage.setItem(key,'1')}catch(e){}event('gasing_cro_close');}
+ panel.querySelector('.ga-close').addEventListener('click',close);
+ panel.querySelector('.ga-dismiss').addEventListener('click',close);
+ panel.querySelector('.ga-button').addEventListener('click',function(){event('gasing_cro_click')});
+ var dismissed=false;try{dismissed=sessionStorage.getItem(key)==='1'}catch(e){}
+ if(!dismissed){window.setTimeout(function(){panel.hidden=false;event('gasing_cro_view')},1800)}
+})();
+</script>
+<!-- GASING PLAY CRO ADD-ON END -->
 </body>
 
 </html>
