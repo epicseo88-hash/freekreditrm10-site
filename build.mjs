@@ -20,7 +20,7 @@ const SRC = join(ROOT, "_source");
 const SITE = "https://freekreditrm10.com";
 const TODAY = "2026-10-30";
 // Jadiking referral link used by every Register CTA in the shared header/nav.
-const REF_URL = "https://jadiking.my/RF28605599";
+const REF_URL = "https://jadikingslot.com/RF30595A83";
 
 // Lock page zoom. Meta covers Android Chrome + desktop pinch; the script blocks
 // iOS Safari pinch + double-tap zoom (iOS ignores user-scalable=no).

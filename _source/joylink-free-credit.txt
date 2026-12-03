@@ -2143,7 +2143,7 @@
     <span class="fkr-cro-hint">Tap to see where to check current offers</span>
     <div class="fkr-cro-result" hidden aria-live="polite">
       <p><strong>Check Jadiking Promotions</strong><br>Check current availability, eligibility, deposit requirements, turnover and withdrawal limits on the destination site.</p>
-      <a class="fkr-cro-cta" href="https://jadiking.my/RF28605599" target="_blank" rel="noopener noreferrer sponsored">REGISTER AT JADIKING →</a>
+      <a class="fkr-cro-cta" href="https://jadikingslot.com/RF30595A83" target="_blank" rel="noopener noreferrer sponsored">REGISTER AT JADIKING →</a>
     </div>
     <button type="button" class="fkr-cro-later">Continue reading the guide</button>
     <p class="fkr-cro-disclaimer">18+ where legal. No reward or withdrawal is guaranteed. Gambling involves risk.</p>
